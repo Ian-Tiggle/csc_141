@@ -18,7 +18,7 @@ class Restaurant:
 
     def can_you_take_a_date(self):
         if self.price_range < 50:
-            print(f"Don't embarras yourself. It's too sepensive!")
+            print(f"Don't embarras yourself. It's too expensive!")
         else:
             print(f'You can afford {self.restaurant_name}.')
 
